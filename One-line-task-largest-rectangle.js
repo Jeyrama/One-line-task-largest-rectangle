@@ -18,3 +18,5 @@ Example:
 rectanglePair=p=>[p/=4,p]
 
 // or
+
+rectanglePair=_=>[_/=4,_]
