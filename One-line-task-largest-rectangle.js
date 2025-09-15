@@ -11,3 +11,6 @@ Example:
   For p = 100, the output should be [25,25].
   For p = 10, the output should be [2.5,2.5].
 */
+
+
+// Solution
