@@ -14,3 +14,5 @@ Example:
 
 
 // Solution
+
+rectanglePair=p=>[p/=4,p]
